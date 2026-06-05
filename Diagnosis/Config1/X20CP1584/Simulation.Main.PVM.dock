@@ -1,0 +1,22 @@
+WATCH Ver=2.00 PLCName=PLC1 CPUName=CPU TaskName=Simulation 
+Position X=0 Y=0 Width=0 Height=0 TabWidth Name=250 Type=0 Scope=0 Force=0 Index=15 ASCIIString=0
+                                    name                                     type force                                                            value level type len format place expand specs
+                            LevelTankViz                                    USINT    0 "                                                              25"    0    5    1   10    0    0         
+                           ConsumptionIn                         AISignalHandling    0 "                                                               *"    0   24    1    0    0    1         
+                                  Signal                         AnalogSignal_typ    0 "                                                               *"    1   24    1    0    0    1         
+                                 PrepVal                                     REAL    0 "                                                             0.0"    2    8    1   10    0    0         
+                                simLevel                                     REAL    0 "                                                            25.0"    0    8    1   10    1    0         
+                           simPosSteamIn                                     REAL    0 "                                                            33.0"    0    8    1   10    1    0         
+                           simPosWaterIn                                     REAL    0 "                                                             0.0"    0    8    1   10    1    0         
+                           simTempHeater                                     REAL    0 "                                                            51.5"    0    8    1   10    1    0         
+                             simTempTank                                     REAL    0 "                                                            18.5"    0    8    1   10    1    0         
+                            IsSimulation                                     BOOL    0 "                                                            TRUE"    0    1    1    2    0    0         
+                   ValveHeaterToTankOpen                         DOSignalHandling    0 "                                                               *"    0   24    1    0    0    1         
+                                  Signal                        DigitalSignal_typ    0 "                                                               *"    1   24    1    0    0    1         
+                                 PrepVal                                     BOOL    0 "                                                           FALSE"    2    1    1    2    0    0         
+                         AValveSteamMore                         DOSignalHandling    0 "                                                               *"    0   24    1    0    0    1         
+                                  Signal                        DigitalSignal_typ    0 "                                                               *"    1   24    1    0    0    1         
+                                 PrepVal                                     BOOL    0 "                                                            TRUE"    2    1    1    2    0    0         
+                     AValveColdWaterMore                         DOSignalHandling    0 "                                                               *"    0   24    1    0    0    1         
+                                  Signal                        DigitalSignal_typ    0 "                                                               *"    1   24    1    0    0    1         
+                                 PrepVal                                     BOOL    0 "                                                           FALSE"    2    1    1    2    0    0         
